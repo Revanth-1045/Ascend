@@ -224,8 +224,8 @@ export const updateUserStatus = asyncHandler(async (req, res) => {
     title: 'Account Status Updated',
     message:
       accountStatus === 'active'
-        ? 'Your HireTrack account has been approved and is now active.'
-        : `Your HireTrack account status has been updated to "${accountStatus}".`,
+        ? 'Your Ascend account has been approved and is now active.'
+        : `Your Ascend account status has been updated to "${accountStatus}".`,
     type: 'account',
     link: '/login',
     sendEmailAlert: user.role === 'recruiter',

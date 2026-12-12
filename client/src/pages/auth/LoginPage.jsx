@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useForm } from 'react-hook-form';
-import { AlertCircle, BriefcaseBusiness, Loader2 } from 'lucide-react';
+import { AlertCircle, Loader2 } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 
 export default function LoginPage() {
@@ -45,10 +45,12 @@ export default function LoginPage() {
     <div className="mx-auto flex min-h-[calc(100vh-8rem)] max-w-md flex-col justify-center px-4 py-12">
       <div className="rounded-2xl border border-slate-200/90 bg-white p-8 shadow-card-hover">
         <div className="mb-6 text-center">
-          <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-navy-700 to-navy-900 text-white shadow-sm">
-            <BriefcaseBusiness className="h-5 w-5" />
-          </div>
-          <h1 className="text-2xl font-bold text-slate-900">Sign in to HireTrack</h1>
+          <img
+            src="/favicon.svg"
+            alt="Ascend logo"
+            className="mx-auto mb-3 h-12 w-12 rounded-xl shadow-sm"
+          />
+          <h1 className="text-2xl font-bold text-slate-900">Sign in to Ascend</h1>
           <p className="mt-1 text-sm text-slate-500">
             Access your student, recruiter, or placement admin dashboard
           </p>

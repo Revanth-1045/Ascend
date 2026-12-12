@@ -56,7 +56,7 @@ export default function RegisterPage() {
     <div className="mx-auto max-w-2xl px-4 py-12">
       <div className="rounded-2xl border border-slate-200/90 bg-white p-8 shadow-card-hover">
         <div className="mb-6">
-          <h1 className="text-2xl font-bold text-slate-900">Create your HireTrack account</h1>
+          <h1 className="text-2xl font-bold text-slate-900">Create your Ascend account</h1>
           <p className="mt-1 text-sm text-slate-500">
             All fields marked with * are required to complete registration
           </p>

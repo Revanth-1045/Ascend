@@ -303,9 +303,9 @@ export const forgotPassword = asyncHandler(async (req, res) => {
 
   const emailResult = await sendEmail({
     to: user.email,
-    subject: 'HireTrack Password Reset Request',
-    text: `Reset your HireTrack password using this link (valid for 30 minutes): ${resetUrl}`,
-    html: `<p>You requested a password reset for your HireTrack account.</p><p><a href="${resetUrl}">Reset Password</a> (valid for 30 minutes)</p>`,
+    subject: 'Ascend Password Reset Request',
+    text: `Reset your Ascend password using this link (valid for 30 minutes): ${resetUrl}`,
+    html: `<p>You requested a password reset for your Ascend account.</p><p><a href="${resetUrl}">Reset Password</a> (valid for 30 minutes)</p>`,
   });
 
   res.status(200).json({

@@ -37,7 +37,7 @@ export default function LandingPage() {
               </span>
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-slate-600">
-              HireTrack connects graduating students, verified recruiters, and placement
+              Ascend connects graduating students, verified recruiters, and placement
               administrators in one structured workspace with automated eligibility checks,
               interview scheduling, and real-time analytics.
             </p>

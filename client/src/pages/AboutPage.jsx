@@ -5,9 +5,9 @@ export default function AboutPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6 lg:px-8">
       <div className="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm sm:p-10">
-        <h1 className="text-3xl font-bold text-slate-900">About HireTrack</h1>
+        <h1 className="text-3xl font-bold text-slate-900">About Ascend</h1>
         <p className="mt-4 text-base leading-relaxed text-slate-600">
-          HireTrack is a full-stack Placement Management System built with the MERN stack
+          Ascend is a full-stack Placement Management System built with the MERN stack
           (MongoDB, Express.js, React, and Node.js) to modernize university recruitment drives.
           It eliminates spreadsheet chaos by giving placement officers, corporate recruiters,
           and graduating students a unified, auditable hiring pipeline.

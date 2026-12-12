@@ -21,14 +21,14 @@ export const createNotification = async ({
   if (sendEmailAlert && recipientEmail) {
     await sendEmail({
       to: recipientEmail,
-      subject: `HireTrack: ${title}`,
+      subject: `Ascend: ${title}`,
       text: message,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 560px; margin: 0 auto; color: #1e293b;">
           <h2 style="color: #0f172a;">${title}</h2>
           <p style="line-height: 1.6;">${message}</p>
           <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 20px 0;" />
-          <p style="font-size: 12px; color: #64748b;">HireTrack Campus Placement Platform</p>
+          <p style="font-size: 12px; color: #64748b;">Ascend Campus Placement Platform</p>
         </div>
       `,
     });

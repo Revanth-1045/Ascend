@@ -3,7 +3,6 @@ import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-do
 import {
   Bell,
   Briefcase,
-  BriefcaseBusiness,
   Building2,
   CalendarClock,
   FileText,
@@ -67,11 +66,13 @@ export default function DashboardLayout() {
     <div className="flex h-full flex-col bg-[#111622] text-slate-300">
       <div className="flex h-16 items-center justify-between border-b border-white/[0.08] px-5">
         <Link to="/" className="group flex items-center gap-2.5">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-navy-600 to-navy-800 text-white shadow-sm ring-1 ring-white/15 transition-transform duration-200 group-hover:scale-105">
-            <BriefcaseBusiness className="h-4 w-4" />
-          </div>
+          <img
+            src="/favicon.svg"
+            alt="Ascend logo"
+            className="h-8 w-8 rounded-lg shadow-sm ring-1 ring-white/15 transition-transform duration-200 group-hover:scale-105"
+          />
           <span className="text-base font-bold tracking-tight text-white">
-            Hire<span className="text-sky-400">Track</span>
+            Ascend
           </span>
         </Link>
         <button

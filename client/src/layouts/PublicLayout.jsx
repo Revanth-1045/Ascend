@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
-import { BriefcaseBusiness, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
 export default function PublicLayout() {
@@ -20,11 +20,13 @@ export default function PublicLayout() {
       <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/85 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <Link to="/" className="group flex items-center gap-2.5">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-navy-700 to-navy-900 text-white shadow-sm transition-transform duration-200 group-hover:scale-105">
-              <BriefcaseBusiness className="h-5 w-5" />
-            </div>
+            <img
+              src="/favicon.svg"
+              alt="Ascend logo"
+              className="h-9 w-9 rounded-lg shadow-sm transition-transform duration-200 group-hover:scale-105"
+            />
             <span className="text-lg font-bold tracking-tight text-slate-900">
-              Hire<span className="text-navy-600">Track</span>
+              Ascend
             </span>
           </Link>
 
@@ -142,7 +144,7 @@ export default function PublicLayout() {
       <footer className="border-t border-slate-200 bg-white py-8">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 text-sm text-slate-500 sm:flex-row sm:px-6 lg:px-8">
           <p className="font-medium text-slate-700">
-            HireTrack Placement Management System
+            Ascend Placement Management System
           </p>
           <p>Built with the MERN Stack — Campus Recruitment Platform</p>
         </div>

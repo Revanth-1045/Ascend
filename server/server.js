@@ -18,7 +18,7 @@ const startServer = async () => {
 
   const server = app.listen(PORT, () => {
     console.log(
-      `HireTrack server running in ${process.env.NODE_ENV || 'development'} mode on port ${PORT}`
+      `Ascend server running in ${process.env.NODE_ENV || 'development'} mode on port ${PORT}`
     );
   });
 

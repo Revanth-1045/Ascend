@@ -56,7 +56,7 @@ app.use('/api', apiRateLimiter);
 app.get('/api/health', (_req, res) => {
   res.status(200).json({
     success: true,
-    service: 'HireTrack API',
+    service: 'Ascend API',
     timestamp: new Date().toISOString(),
   });
 });
