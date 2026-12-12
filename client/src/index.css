@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#f7f8fa] text-slate-900 font-sans selection:bg-slate-200 selection:text-slate-900;
+  }
+
+  input,
+  select,
+  textarea {
+    @apply transition-all duration-150;
+  }
+
+  button,
+  a {
+    @apply transition-all duration-150;
+  }
+}
+
+@layer components {
+  .page-enter {
+    @apply animate-fade-in-up;
+  }
+
+  .card-surface {
+    @apply rounded-xl border border-slate-200/90 bg-white shadow-card transition-all duration-200;
+  }
+
+  .card-interactive {
+    @apply rounded-xl border border-slate-200/90 bg-white shadow-card transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-card-hover;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-b from-navy-700 to-navy-800 px-4 py-2.5 text-sm font-semibold text-white shadow-sm ring-1 ring-inset ring-white/10 transition-all duration-150 hover:from-navy-600 hover:to-navy-800 hover:shadow active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-55;
+  }
+
+  .bg-hero-grid {
+    background-color: #ffffff;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(27, 54, 93, 0.07), transparent),
+      linear-gradient(to right, rgba(148, 163, 184, 0.07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
+    background-size: 100% 100%, 36px 36px, 36px 36px;
+  }
+}
+
+/* Subtle scrollbar for dashboard panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
