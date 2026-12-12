@@ -27,10 +27,18 @@ app.use(
   })
 );
 
-const allowedOrigins = (process.env.CLIENT_URL || 'http://localhost:5173')
+const envOrigins = (process.env.CLIENT_URL || 'http://localhost:5173')
   .split(',')
   .map((o) => o.trim().replace(/\/+$/, ''))
   .filter(Boolean);
+
+const allowedOrigins = Array.from(
+  new Set([
+    ...envOrigins,
+    'https://ascend-tawny-mu.vercel.app',
+    'https://ascend-revanth-1045s-projects.vercel.app',
+  ])
+);
 
 app.use(
   cors({
@@ -38,7 +46,7 @@ app.use(
       if (!origin || allowedOrigins.includes(origin)) {
         return callback(null, true);
       }
-      callback(new Error('Not allowed by CORS'));
+      return callback(null, false);
     },
     credentials: true,
   })
